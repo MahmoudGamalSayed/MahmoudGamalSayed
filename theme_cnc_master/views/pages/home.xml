@@ -1,161 +1,166 @@
 <odoo>
     <template id="homepage" name="CNC Master Homepage" page="True">
-        <section class="cm-hero">
-            <div class="container">
-                <div class="row align-items-center">
-                    <div class="col-lg-7">
-                        <p class="cm-eyebrow">CNC MASTER</p>
-                        <h1 class="cm-hero-title">حلول ماكينات CNC متكاملة للمصانع وخطوط الإنتاج</h1>
-                        <p class="cm-hero-subtitle">
-                            خبرة أكثر من 25 عامًا في توريد، تركيب، وصيانة ماكينات CNC مع دعم فني سريع وقطع غيار معتمدة.
-                        </p>
-                        <div class="cm-hero-actions">
-                            <a class="btn btn-primary" href="#cm-contact">اطلب عرض سعر</a>
-                            <a class="btn btn-outline-light" href="#cm-services">استكشف الخدمات</a>
-                        </div>
-                        <div class="cm-hero-meta">
-                            <div>
-                                <span class="cm-hero-number">25+</span>
-                                <span class="cm-hero-label">سنوات خبرة</span>
+        <t t-call="website.layout">
+            <t t-set="company" t-value="website.company_id"/>
+            <div id="wrap" class="cm-page">
+                <section class="cm-hero">
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-lg-7">
+                                <p class="cm-eyebrow">CNC MASTER</p>
+                                <h1 class="cm-hero-title">حلول ماكينات CNC متكاملة للمصانع وخطوط الإنتاج</h1>
+                                <p class="cm-hero-subtitle">
+                                    خبرة أكثر من 25 عامًا في توريد، تركيب، وصيانة ماكينات CNC مع دعم فني سريع وقطع غيار معتمدة.
+                                </p>
+                                <div class="cm-hero-actions">
+                                    <a class="btn btn-primary" href="#cm-contact">اطلب عرض سعر</a>
+                                    <a class="btn btn-outline-light" href="#cm-services">استكشف الخدمات</a>
+                                </div>
+                                <div class="cm-hero-meta">
+                                    <div>
+                                        <span class="cm-hero-number">25+</span>
+                                        <span class="cm-hero-label">سنوات خبرة</span>
+                                    </div>
+                                    <div>
+                                        <span class="cm-hero-number">3</span>
+                                        <span class="cm-hero-label">علامات معتمدة</span>
+                                    </div>
+                                    <div>
+                                        <span class="cm-hero-number">24/7</span>
+                                        <span class="cm-hero-label">دعم فني</span>
+                                    </div>
+                                </div>
                             </div>
-                            <div>
-                                <span class="cm-hero-number">3</span>
-                                <span class="cm-hero-label">علامات معتمدة</span>
+                            <div class="col-lg-5">
+                                <div class="cm-hero-card">
+                                    <h3>نقدّم لك</h3>
+                                    <ul>
+                                        <li>توريد ماكينات CNC جديدة ومجددة</li>
+                                        <li>تركيب وتشغيل داخل المصنع</li>
+                                        <li>تدريب طاقم التشغيل</li>
+                                        <li>عقود صيانة وقطع غيار</li>
+                                    </ul>
+                                    <a class="btn btn-light" href="#cm-contact">تواصل معنا</a>
+                                </div>
                             </div>
-                            <div>
-                                <span class="cm-hero-number">24/7</span>
-                                <span class="cm-hero-label">دعم فني</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="cm-section" id="cm-services">
+                    <div class="container">
+                        <div class="cm-section-header">
+                            <p class="cm-eyebrow">خدماتنا</p>
+                            <h2>حلول CNC شاملة من البداية للنهاية</h2>
+                        </div>
+                        <div class="row g-4">
+                            <div class="col-md-6 col-lg-3">
+                                <div class="cm-card">
+                                    <h3>توريد الماكينات</h3>
+                                    <p>نوفّر أحدث موديلات CNC المناسبة لاحتياجات خطوط الإنتاج المختلفة.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-3">
+                                <div class="cm-card">
+                                    <h3>التركيب والتشغيل</h3>
+                                    <p>فريق فني متخصص لتركيب الماكينات وتشغيلها بكفاءة عالية.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-3">
+                                <div class="cm-card">
+                                    <h3>الصيانة الدورية</h3>
+                                    <p>برامج صيانة وقائية تقلل الأعطال وتحافظ على الأداء.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-3">
+                                <div class="cm-card">
+                                    <h3>قطع الغيار</h3>
+                                    <p>توفير قطع غيار أصلية مع ضمان الجودة وسرعة التوريد.</p>
+                                </div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-5">
-                        <div class="cm-hero-card">
-                            <h3>نقدّم لك</h3>
-                            <ul>
-                                <li>توريد ماكينات CNC جديدة ومجددة</li>
-                                <li>تركيب وتشغيل داخل المصنع</li>
-                                <li>تدريب طاقم التشغيل</li>
-                                <li>عقود صيانة وقطع غيار</li>
-                            </ul>
-                            <a class="btn btn-light" href="#cm-contact">تواصل معنا</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+                </section>
 
-        <section class="cm-section" id="cm-services">
-            <div class="container">
-                <div class="cm-section-header">
-                    <p class="cm-eyebrow">خدماتنا</p>
-                    <h2>حلول CNC شاملة من البداية للنهاية</h2>
-                </div>
-                <div class="row g-4">
-                    <div class="col-md-6 col-lg-3">
-                        <div class="cm-card">
-                            <h3>توريد الماكينات</h3>
-                            <p>نوفّر أحدث موديلات CNC المناسبة لاحتياجات خطوط الإنتاج المختلفة.</p>
+                <section class="cm-section cm-brands">
+                    <div class="container">
+                        <div class="cm-section-header">
+                            <p class="cm-eyebrow">العلامات التجارية</p>
+                            <h2>وكيل حصري لعلامات عالمية</h2>
+                        </div>
+                        <div class="cm-brand-grid">
+                            <div class="cm-brand">HAMMER</div>
+                            <div class="cm-brand">TEMPO</div>
+                            <div class="cm-brand">TRUEPLUS</div>
                         </div>
                     </div>
-                    <div class="col-md-6 col-lg-3">
-                        <div class="cm-card">
-                            <h3>التركيب والتشغيل</h3>
-                            <p>فريق فني متخصص لتركيب الماكينات وتشغيلها بكفاءة عالية.</p>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-3">
-                        <div class="cm-card">
-                            <h3>الصيانة الدورية</h3>
-                            <p>برامج صيانة وقائية تقلل الأعطال وتحافظ على الأداء.</p>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-3">
-                        <div class="cm-card">
-                            <h3>قطع الغيار</h3>
-                            <p>توفير قطع غيار أصلية مع ضمان الجودة وسرعة التوريد.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+                </section>
 
-        <section class="cm-section cm-brands">
-            <div class="container">
-                <div class="cm-section-header">
-                    <p class="cm-eyebrow">العلامات التجارية</p>
-                    <h2>وكيل حصري لعلامات عالمية</h2>
-                </div>
-                <div class="cm-brand-grid">
-                    <div class="cm-brand">HAMMER</div>
-                    <div class="cm-brand">TEMPO</div>
-                    <div class="cm-brand">TRUEPLUS</div>
-                </div>
-            </div>
-        </section>
+                <section class="cm-section cm-highlight">
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-lg-7">
+                                <h2>شريكك التقني لتطوير المصنع</h2>
+                                <p>
+                                    نقدّم حلول متكاملة لرفع كفاءة الإنتاج مع خطط تمويل وخيارات صيانة مرنة تناسب كل عميل.
+                                </p>
+                            </div>
+                            <div class="col-lg-5">
+                                <div class="cm-highlight-box">
+                                    <h3>لماذا CNC Master؟</h3>
+                                    <ul>
+                                        <li>خبرة ميدانية مثبتة في السوق المصري</li>
+                                        <li>فريق دعم سريع الاستجابة</li>
+                                        <li>تدريب عملي داخل موقع العميل</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
 
-        <section class="cm-section cm-highlight">
-            <div class="container">
-                <div class="row align-items-center">
-                    <div class="col-lg-7">
-                        <h2>شريكك التقني لتطوير المصنع</h2>
-                        <p>
-                            نقدّم حلول متكاملة لرفع كفاءة الإنتاج مع خطط تمويل وخيارات صيانة مرنة تناسب كل عميل.
-                        </p>
-                    </div>
-                    <div class="col-lg-5">
-                        <div class="cm-highlight-box">
-                            <h3>لماذا CNC Master؟</h3>
-                            <ul>
-                                <li>خبرة ميدانية مثبتة في السوق المصري</li>
-                                <li>فريق دعم سريع الاستجابة</li>
-                                <li>تدريب عملي داخل موقع العميل</li>
-                            </ul>
+                <section class="cm-section cm-awards">
+                    <div class="container">
+                        <div class="cm-section-header">
+                            <p class="cm-eyebrow">الجوائز والمعارض</p>
+                            <h2>إنجازات وشهادات مشاركة مميزة</h2>
+                        </div>
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <div class="cm-card">
+                                    <h3>MACTECH 2024</h3>
+                                    <p>مشاركة في أكبر معرض صناعي في مصر مع عرض حلول CNC متقدمة.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="cm-card">
+                                    <h3>25 سنة نجاح</h3>
+                                    <p>تكريم بمناسبة مرور 25 عامًا من القيادة في حلول CNC.</p>
+                                </div>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </div>
-        </section>
+                </section>
 
-        <section class="cm-section cm-awards">
-            <div class="container">
-                <div class="cm-section-header">
-                    <p class="cm-eyebrow">الجوائز والمعارض</p>
-                    <h2>إنجازات وشهادات مشاركة مميزة</h2>
-                </div>
-                <div class="row g-4">
-                    <div class="col-md-6">
-                        <div class="cm-card">
-                            <h3>MACTECH 2024</h3>
-                            <p>مشاركة في أكبر معرض صناعي في مصر مع عرض حلول CNC متقدمة.</p>
+                <section class="cm-section cm-contact" id="cm-contact">
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-lg-7">
+                                <h2>تواصل معنا الآن</h2>
+                                <p>احصل على استشارة مجانية واكتشف أفضل الحلول لمصنعك.</p>
+                            </div>
+                            <div class="col-lg-5">
+                                <div class="cm-contact-box">
+                                    <p><strong>الهاتف:</strong> <t t-esc="company.phone or '+20 10 0000 0000'"/></p>
+                                    <p><strong>البريد:</strong> <t t-esc="company.email or 'info@cncmaster-egypt.com'"/></p>
+                                    <p><strong>العنوان:</strong> <t t-esc="company.partner_id.contact_address or 'القاهرة - مصر'"/></p>
+                                    <a class="btn btn-primary w-100" t-att-href="'mailto:%s' % (company.email or 'info@cncmaster-egypt.com')">أرسل رسالة</a>
+                                </div>
+                            </div>
                         </div>
                     </div>
-                    <div class="col-md-6">
-                        <div class="cm-card">
-                            <h3>25 سنة نجاح</h3>
-                            <p>تكريم بمناسبة مرور 25 عامًا من القيادة في حلول CNC.</p>
-                        </div>
-                    </div>
-                </div>
+                </section>
             </div>
-        </section>
-
-        <section class="cm-section cm-contact" id="cm-contact">
-            <div class="container">
-                <div class="row align-items-center">
-                    <div class="col-lg-7">
-                        <h2>تواصل معنا الآن</h2>
-                        <p>احصل على استشارة مجانية واكتشف أفضل الحلول لمصنعك.</p>
-                    </div>
-                    <div class="col-lg-5">
-                        <div class="cm-contact-box">
-                            <p><strong>الهاتف:</strong> +20 10 0000 0000</p>
-                            <p><strong>البريد:</strong> info@cncmaster-egypt.com</p>
-                            <p><strong>العنوان:</strong> القاهرة - مصر</p>
-                            <a class="btn btn-primary w-100" href="mailto:info@cncmaster-egypt.com">أرسل رسالة</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+        </t>
     </template>
 </odoo>

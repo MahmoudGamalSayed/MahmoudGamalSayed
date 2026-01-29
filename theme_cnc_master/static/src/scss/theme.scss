@@ -2,6 +2,11 @@ $cm-orange: #f26a1b;
 $cm-dark: #1f1f1f;
 $cm-light: #f7f7f9;
 
+.cm-page {
+    direction: rtl;
+    font-family: "Cairo", "Tajawal", sans-serif;
+}
+
 .cm-hero {
     background: linear-gradient(120deg, rgba(31, 31, 31, 0.95), rgba(31, 31, 31, 0.7));
     color: #fff;
